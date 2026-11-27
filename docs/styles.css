@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #25183f;
+  background: #f4f0ff;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 64rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 6vw, 5rem);
+}
+
+header {
+  padding-block: clamp(2rem, 9vw, 7rem);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3.5rem, 12vw, 9rem);
+  font-weight: 750;
+  line-height: 0.95;
+  letter-spacing: -0.075em;
+}
+
+header p {
+  margin: 1.25rem 0 0;
+  font-size: clamp(1.1rem, 3vw, 1.45rem);
+}
+
+nav {
+  padding-block: 1.5rem;
+  border-block: 1px solid #c6b8e2;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+}
+
+ul {
+  display: grid;
+  gap: 0.625rem;
+  margin: 0;
+  padding-inline-start: 1.25rem;
+}
+
+a {
+  color: #5030a0;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+footer {
+  margin-block-start: 1.5rem;
+}
